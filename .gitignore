@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.build/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments and environments
+.venv/
+.env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Test/coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Data dumps
+*.parquet
+*.feather
+*.csv.gz
+
+# Cache
+**/.mypy_cache/
+**/.cache/
