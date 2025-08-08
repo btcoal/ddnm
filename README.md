@@ -1,8 +1,4 @@
-Perfect. Here’s your **fully revised `ddm-implementation.md`** with the four refinements integrated inline, plus **worked numeric examples** for both model-probability updates and one-step recoupling so you (or an agent) can test the logic immediately.
-
----
-
-# Implementation Plan for Dynamic Dependence Network Models (DDNM)
+# Dynamic Dependence Network Models (DDNM)
 
 This plan outlines a **clear, minimal, research-oriented** Python implementation of DDNMs (Dynamic Dependence Network Models) as described by Zhao, Xie, and West (2016). The focus is on code clarity and core model logic over optimization, using standard libraries like **NumPy**, **pandas**, **SciPy**, **matplotlib**, etc.
 The input data is assumed to be a pandas DataFrame (time index × series columns), with an initial scale of 20–100 time series.
